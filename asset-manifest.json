@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.69c8a5ab.css",
+    "main.js": "/portfolio/static/js/main.4ae0a8db.js",
+    "static/js/453.830ffbcc.chunk.js": "/portfolio/static/js/453.830ffbcc.chunk.js",
+    "static/media/icon-character.png": "/portfolio/static/media/icon-character.114056fc42edb7ceb2df.png",
+    "static/media/cert-Front-End-fcc.png": "/portfolio/static/media/cert-Front-End-fcc.c1a4e06d96e3ef7c8743.png",
+    "static/media/weather.png": "/portfolio/static/media/weather.81f070117a6c32bf8a27.png",
+    "static/media/hero-bg.png": "/portfolio/static/media/hero-bg.23f350ad27641fc30a44.png",
+    "static/media/cert-js-fcc.png": "/portfolio/static/media/cert-js-fcc.dfffdec5fe5e32ff4f8a.png",
+    "static/media/cert-webd-esign-fcc.png": "/portfolio/static/media/cert-webd-esign-fcc.111883935d0943f3ec2d.png",
+    "static/media/PlatformGame.png": "/portfolio/static/media/PlatformGame.e9fae363be57ab01cdfa.png",
+    "static/media/calculator.png": "/portfolio/static/media/calculator.0e856ce9049471666dca.png",
+    "static/media/icon-bicycle.png": "/portfolio/static/media/icon-bicycle.c50f8dde2fa0f2831f4f.png",
+    "static/media/icon-webpage.png": "/portfolio/static/media/icon-webpage.4e2173e9e2d105332a0a.png",
+    "static/media/RandomQuoteMachine.png": "/portfolio/static/media/RandomQuoteMachine.25d6b92c45641785ffbd.png",
+    "static/media/icon-settings.png": "/portfolio/static/media/icon-settings.85bba64b666f6ec31118.png",
+    "static/media/icon-css.png": "/portfolio/static/media/icon-css.5edc909c4769b0c341aa.png",
+    "static/media/icon-html.png": "/portfolio/static/media/icon-html.0e8df778682e51fcee2a.png",
+    "static/media/icon-js.png": "/portfolio/static/media/icon-js.aaba40cb82b0ee8a6271.png",
+    "static/media/whatsapp-icon.svg": "/portfolio/static/media/whatsapp-icon.c988fe0cf29b13ceede701dcdfada640.svg",
+    "static/media/github_dark.svg": "/portfolio/static/media/github_dark.a651ecdc4406c752cae075d84ee2a310.svg",
+    "index.html": "/portfolio/index.html",
+    "static/media/gmail.svg": "/portfolio/static/media/gmail.801c964cf8aaf5d7548b5dcf4051b3d5.svg",
+    "main.69c8a5ab.css.map": "/portfolio/static/css/main.69c8a5ab.css.map",
+    "main.4ae0a8db.js.map": "/portfolio/static/js/main.4ae0a8db.js.map",
+    "453.830ffbcc.chunk.js.map": "/portfolio/static/js/453.830ffbcc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.69c8a5ab.css",
+    "static/js/main.4ae0a8db.js"
+  ]
+}
