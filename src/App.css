@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  width: 100%;
+  background-image: url(./assets/images/hero-bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.hidden-before-scroll {
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: all 2s ease;
+}
+
+.show-on-scroll {
+  transform: translateX(0);
+  opacity: 1;
+  transition: all 2s ease;
+} 

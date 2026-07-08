@@ -1,0 +1,34 @@
+.Projects-section-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.Project-card {
+    width: 400px;
+    padding: 10px;
+    margin: 20px;
+    background: #ffffff;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Project-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: -8px 15px 30px rgba(0, 191, 255, 0.25), -4px 5px 15px rgba(138, 43, 226, 0.2), -6px 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.Project-card-link {
+    text-decoration: none;
+    color: #000;
+}
+
+.Project-img {
+    width: 100%;
+    border-radius: 10px;
+    height: 50%;
+}

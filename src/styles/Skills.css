@@ -1,0 +1,94 @@
+.container-skills {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.container-img {
+  direction: rtl;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative !important;
+}
+
+.imgCode {
+  width: 100%;
+  position: absolute;
+}
+
+.imgTrs {
+  width: 100%;
+  margin-right: 20px;
+  position: absolute;
+}
+
+.imgPrgram {
+  width: 100%;
+  margin-top: -50px;
+  margin-right: 80px;
+  position: absolute;
+}
+
+
+.FreeCodeCamp {
+  text-decoration: none;
+  color: #00bfff;
+  font-weight: bold;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.FreeCodeCamp::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #00bfff;
+  transform-origin: bottom right;
+  transition: transform 0.35s ease-out;
+}
+
+.FreeCodeCamp:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+.cv {
+  margin-top: 130px;
+  text-align: center;
+  width: 100%;
+  direction: rtl;
+}
+
+@media (max-width: 700px) {
+  .cv {
+    margin-top: 0px;
+    width: 100%;
+    text-align: center;
+    order: 2;
+  }
+
+  .container-img {
+    aspect-ratio: 4 / 1;
+  }
+
+  .container-skills {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .imgCode,
+  .imgTrs,
+  .imgPrgram {
+    width: 50%;
+  }
+
+}

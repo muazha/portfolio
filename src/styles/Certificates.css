@@ -1,0 +1,35 @@
+.Certificates-container {
+  min-height: 50vh;
+}
+
+.Certificates-grid {
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+.Certificates-grid>a {
+  margin: 0px 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), 0 2px 10px rgba(138, 43, 226, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Certificates-grid>a:nth-child(3) {
+  grid-column: span 2;
+  justify-self: center;
+  width: 50%;
+}
+
+.Certificates-grid>a:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: -8px 15px 35px rgba(0, 191, 255, 0.15), -6px 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+.Certificates-image {
+  width: 100%;
+  margin: 10px;
+}
+
+@media (max-width: 500px) {
+
+
+}
